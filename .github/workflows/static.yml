@@ -40,7 +40,7 @@ jobs:
         with:
           # Catatan: Jika kamu pakai Vite, biarkan './dist'. 
           # Jika di VS Code foldernya bernama 'build' setelah dijalankan, ganti menjadi './build'
-          path: './dist' 
+          path: './build' 
 
       - name: Deploy to GitHub Pages
         id: deployment
